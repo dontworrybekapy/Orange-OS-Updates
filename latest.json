@@ -1,8 +1,8 @@
 {
-  "version": "2.17",
-  "notes": "Orange Hello: вход по лицу и отпечатку. Все настройки в одном месте, смена пароля, блокировка по времени, кнопки выключения в среде восстановления.",
-  "zip": "orange-update-2.17.zip",
-  "sha256": "da1e6bd47f7e157734bb06ea2639c49ff16a34e4c04d0be289073138ad241eac",
-  "deb": "orange-os-2.17.deb",
-  "deb_sha256": "a5ea5eacc38a3401031139211c89ad7630b1ca03ff09870cfa556f66d142d8f5"
+  "version": "2.18",
+  "notes": "Новые значки, матовое стекло в окнах, плитки панели двигаются, анимации Orange Hello, новый указатель мыши.",
+  "zip": "orange-update-2.18.zip",
+  "sha256": "0821f1b2ee2d4e1a60bbfe602784f6e7c44cccff73f17ca6b1f1c0ebadb4afda",
+  "deb": "orange-os-2.18.deb",
+  "deb_sha256": "44124696fc11e30d918eba192e6e6972e07aace9659f94f84ea7ed06a58f4a46"
 }
